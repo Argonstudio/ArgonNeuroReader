@@ -34,12 +34,17 @@
 
 ## Что получается в итоге?
 
-Пример звучания книги в переозвучке Edge TTS/Мой голос: <a href="https://drive.google.com/file/d/1mQtj4c0SPY2yOdax7M6NsAkFxYcolBbD/view?usp=drive_link">Открыть пример озвучки в Google файлах</a> или <a href="https://youtu.be/txs1eiecoso">Смотреть на Youtube</a>.
+Пример звучания книги в переозвучке Edge TTS/Мой голос: <a href="https://drive.google.com/file/d/1WAdi400e3jCV6EFVEDIkrzT6S1ESEN0J/view?usp=sharing">Открыть пример озвучки в Google файлах</a> или <a href="https://youtu.be/txs1eiecoso">Смотреть на Youtube</a>.
+
+Звучание EdgeTTS/Дмитрий, без переозвучки: https://drive.google.com/file/d/1u-vwBkzy1ZYceUXdEMotReayO_zXPc84/view?usp=sharing
 
 Примеры звучания Silero:
 
-+ Silero/Aidar/Мой голос: <a href="https://drive.google.com/file/d/1uR8xUctQ76N9Ud9S3mV8Qhuc7aR1cS99/view?usp=drive_link">Открыть пример озвучки</a>. 
-+ Silero/Aidar/Только чистка голоса от роботизированности <a href="https://drive.google.com/file/d/1e4HP8xYwgHehOJkn4904XaG246klK3vO/view?usp=drive_link">Открыть пример озвучки</a>. 
++ Silero/Aidar/Мой голос: <a href="https://drive.google.com/file/d/13Acsv_3A37WCT5cladQOypOsEipOVXZ7/view?usp=sharing">Открыть пример озвучки</a>. 
++ Silero/Aidar/Только чистка голоса от роботизированности <a href="https://drive.google.com/file/d/1yWrB4cYfh4nAPI-t0P0mPytJTBswQRz9/view?usp=sharing">Открыть пример озвучки</a>. 
+Для Айдара написан отдельный файл для чистки голоса.
+
++ Silero/Евгений/ Более грубая чистка чем у Айдара, остается метал от изначальной озвучки Silero <a href="https://drive.google.com/file/d/1MUOiZFXdnezXhhGcoaU373EcKUjkA3kO/view?usp=sharing">Открыть пример озвучки</a>. 
 
 Далее подробное описание возможностей и описание процесса установки.
 
