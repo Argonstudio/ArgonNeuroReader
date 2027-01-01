@@ -42,9 +42,9 @@
 
 + Silero/Aidar/Мой голос: <a href="https://drive.google.com/file/d/13Acsv_3A37WCT5cladQOypOsEipOVXZ7/view?usp=sharing">Открыть пример озвучки</a>. 
 + Silero/Aidar/Только чистка голоса от роботизированности <a href="https://drive.google.com/file/d/1yWrB4cYfh4nAPI-t0P0mPytJTBswQRz9/view?usp=sharing">Открыть пример озвучки</a>. 
-Для Айдара написан отдельный файл для чистки голоса.
+Для Айдара написан отдельный файл для чистки голоса, убирает фоновый металлический звук.
 
-+ Silero/Евгений/ Более грубая чистка чем у Айдара, остается метал от изначальной озвучки Silero <a href="https://drive.google.com/file/d/1MUOiZFXdnezXhhGcoaU373EcKUjkA3kO/view?usp=sharing">Открыть пример озвучки</a>. 
++ Silero/Евгений/ Более грубая чистка, чем у Айдара, остается металл от изначальной озвучки Silero <a href="https://drive.google.com/file/d/1MUOiZFXdnezXhhGcoaU373EcKUjkA3kO/view?usp=sharing">Открыть пример озвучки</a>. 
 
 Далее подробное описание возможностей и описание процесса установки.
 
@@ -689,10 +689,14 @@ Example of a book narrated using Edge TTS / My voice clone:
 
 * 🎬 **[YouTube Video](https://youtu.be/txs1eiecoso)** 
 
-Silero audio samples:
+Book narration sample with voice conversion (Edge TTS / My Voice): [Open audio sample in Google Drive](https://google.com).
 
-+ Silero / Aidar / My voice clone: <a href="https://drive.google.com/file/d/1uR8xUctQ76N9Ud9S3mV8Qhuc7aR1cS99/view?usp=drive_link">Open audio sample</a>.
-+ Silero / Aidar / Voice cleaning only (robotic effect removal): <a href="https://drive.google.com/file/d/1e4HP8xYwgHehOJkn4904XaG246klK3vO/view?usp=drive_link">Open audio sample</a>.
+Edge TTS / Dmitry sample, without voice conversion: [Open audio sample in Google Drive](https://google.com)
+
+Silero voice samples:
+* **Silero / Aidar / My Voice:** [Open audio sample](https://google.com)
+* **Silero / Aidar / De-robotization cleanup only:** [Open audio sample](https://google.com). A dedicated voice cleanup script was written for Aidar to remove the background metallic sound.
+* **Silero / Eugene / Rougher cleanup than Aidar's:** [Open audio sample](https://google.com). Some metallic artifacts from the original Silero TTS remain.
 
 Below is a detailed description of features and the installation process.
 
