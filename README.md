@@ -34,17 +34,17 @@
 
 ## Что получается в итоге?
 
-Пример звучания книги в переозвучке Edge TTS/Мой голос: <a href="https://drive.google.com/file/d/1WAdi400e3jCV6EFVEDIkrzT6S1ESEN0J/view?usp=sharing">Открыть пример озвучки в Google файлах</a> или <a href="https://youtu.be/txs1eiecoso">Смотреть на Youtube</a>.
+Пример звучания книги в переозвучке Edge TTS/Мой голос: [Открыть пример озвучки в Google файлах](https://drive.google.com/file/d/1LlgMJetkDFS3_6Z5unaOiHCfhyhc73WE/view?usp=sharing) или <a href="https://youtu.be/txs1eiecoso">Смотреть на Youtube</a>.
 
-Звучание EdgeTTS/Дмитрий, без переозвучки: https://drive.google.com/file/d/1u-vwBkzy1ZYceUXdEMotReayO_zXPc84/view?usp=sharing
+Звучание EdgeTTS/Дмитрий, без переозвучки: https://drive.google.com/file/d/1w3CyfTqJ6o-pY56JmINbXkcWXOw9aiaN/view?usp=sharing
 
 Примеры звучания Silero:
 
-+ Silero/Aidar/Мой голос: <a href="https://drive.google.com/file/d/13Acsv_3A37WCT5cladQOypOsEipOVXZ7/view?usp=sharing">Открыть пример озвучки</a>. 
-+ Silero/Aidar/Только чистка голоса от роботизированности <a href="https://drive.google.com/file/d/1yWrB4cYfh4nAPI-t0P0mPytJTBswQRz9/view?usp=sharing">Открыть пример озвучки</a>. 
++ Silero/Aidar/Мой голос: [Открыть пример озвучки](https://drive.google.com/file/d/1LVi_-SixW4pwA4GYxmjKsDaKoAbbNEdr/view?usp=sharing). 
++ Silero/Aidar/Только чистка голоса от роботизированности [Открыть пример озвучки](https://drive.google.com/file/d/1xaQVP-yp0fCXxt5meWtC59cmXRkwIln_/view?usp=sharing). 
 Для Айдара написан отдельный файл для чистки голоса, убирает фоновый металлический звук.
 
-+ Silero/Евгений/ Более грубая чистка, чем у Айдара, остается металл от изначальной озвучки Silero <a href="https://drive.google.com/file/d/1MUOiZFXdnezXhhGcoaU373EcKUjkA3kO/view?usp=sharing">Открыть пример озвучки</a>. 
++ Silero/Евгений/ Более грубая чистка, чем у Айдара, остается металл от изначальной озвучки Silero [Открыть пример озвучки](https://drive.google.com/file/d/1ypcv_lgpdIp6wGurUuSDK2qhCUw14j4V/view?usp=sharing). 
 
 Далее подробное описание возможностей и описание процесса установки.
 
