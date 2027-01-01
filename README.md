@@ -690,16 +690,16 @@ Example of a book narrated using Edge TTS / My voice clone:
 * 🎬 **[YouTube Video](https://youtu.be/txs1eiecoso)** 
 
 **Book narration with voice conversion (Edge TTS / My Voice):**  
-[Open audio sample in Google Drive](https://drive.google.com/file/d/1WAdi400e3jCV6EFVEDIkrzT6S1ESEN0J/view) 
+[Open audio sample in Google Drive](https://drive.google.com/file/d/1LlgMJetkDFS3_6Z5unaOiHCfhyhc73WE/view) 
 
 **Edge TTS / Dmitry (without voice conversion):**  
-[Listen to audio sample in Google Drive](https://drive.google.com/file/d/1u-vwBkzy1ZYceUXdEMotReayO_zXPc84/view)
+[Listen to audio sample in Google Drive](https://drive.google.com/file/d/1w3CyfTqJ6o-pY56JmINbXkcWXOw9aiaN/view)
 
 ### Silero TTS voice samples
 
-- **Silero / Aidar / My Voice:** [Listen to audio sample](https://drive.google.com/file/d/13Acsv_3A37WCT5cladQOypOsEipOVXZ7/view).
-- **Silero / Aidar / De-robotization cleanup only:** [Listen to audio sample](https://drive.google.com/file/d/1yWrB4cYfh4nAPI-t0P0mPytJTBswQRz9/view). A dedicated voice cleanup script was developed for Aidar to reduce metallic artifacts in the background.
-- **Silero / Eugene / Rougher cleanup:** [Listen to audio sample](https://drive.google.com/file/d/1MUOiZFXdnezXhhGcoaU373EcKUjkA3kO/view). Some metallic artifacts from the original Silero TTS output remain.
+- **Silero / Aidar / My Voice:** [Listen to audio sample](https://drive.google.com/file/d/1LVi_-SixW4pwA4GYxmjKsDaKoAbbNEdr/view).
+- **Silero / Aidar / De-robotization cleanup only:** [Listen to audio sample](https://drive.google.com/file/d/1xaQVP-yp0fCXxt5meWtC59cmXRkwIln_/view). A dedicated voice cleanup script was developed for Aidar to reduce metallic background artifacts.
+- **Silero / Eugene / Rougher cleanup:** [Listen to audio sample](https://drive.google.com/file/d/1ypcv_lgpdIp6wGurUuSDK2qhCUw14j4V/view). Some metallic artifacts from the original Silero TTS output remain.
 
 Below is a detailed description of features and the installation process.
 
