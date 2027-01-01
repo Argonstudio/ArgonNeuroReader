@@ -34,7 +34,7 @@
 
 ## Что получается в итоге?
 
-Пример звучания книги в переозвучке Edge TTS/Мой голос: [Открыть пример озвучки в Google файлах](https://drive.google.com/file/d/1LlgMJetkDFS3_6Z5unaOiHCfhyhc73WE/view?usp=sharing) или <a href="https://youtu.be/txs1eiecoso">Смотреть на Youtube</a>.
+Пример звучания книги в переозвучке Edge TTS/Мой голос: [Открыть пример озвучки в Google файлах](https://drive.google.com/file/d/1LlgMJetkDFS3_6Z5unaOiHCfhyhc73WE/view?usp=sharing) или [Смотреть на Youtube](https://www.youtube.com/watch?v=RHFaYgTVXkA).
 
 Звучание EdgeTTS/Дмитрий, без переозвучки: https://drive.google.com/file/d/1w3CyfTqJ6o-pY56JmINbXkcWXOw9aiaN/view?usp=sharing
 
@@ -687,7 +687,7 @@ It generates a realistic-sounding audiobook from an input `.fb2` / `.pdf` / `.tx
 
 Example of a book narrated using Edge TTS / My voice clone:
 
-* 🎬 **[YouTube Video](https://youtu.be/txs1eiecoso)** 
+* 🎬 **[YouTube Video](https://www.youtube.com/watch?v=RHFaYgTVXkA)** 
 
 **Book narration with voice conversion (Edge TTS / My Voice):**  
 [Open audio sample in Google Drive](https://drive.google.com/file/d/1LlgMJetkDFS3_6Z5unaOiHCfhyhc73WE/view) 
